@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1764694984 source:c:\projects\aoc2025\aoc01\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+
